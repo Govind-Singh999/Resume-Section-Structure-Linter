@@ -1,0 +1,29 @@
+Actual local execution on Python 3.13.5
+test_alias (test_section_lint.UtilityTests.test_alias) ... ok
+test_bad_count (test_section_lint.UtilityTests.test_bad_count) ... ok
+test_bad_shape (test_section_lint.UtilityTests.test_bad_shape) ... ok
+test_blank (test_section_lint.UtilityTests.test_blank) ... ok
+test_complete (test_section_lint.UtilityTests.test_complete) ... ok
+test_control (test_section_lint.UtilityTests.test_control) ... ok
+test_duplicate (test_section_lint.UtilityTests.test_duplicate) ... ok
+test_empty (test_section_lint.UtilityTests.test_empty) ... ok
+test_unicode (test_section_lint.UtilityTests.test_unicode) ... ok
+test_unknown (test_section_lint.UtilityTests.test_unknown) ... ok
+test_whitespace (test_section_lint.UtilityTests.test_whitespace) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.000s
+
+OK
+
+CLI command: python section_lint.py examples/input.json
+Exit: 0
+{
+  "missing_required_sections": [],
+  "duplicate_sections": [],
+  "empty_section_indices": [
+    4
+  ],
+  "unknown_heading_indices": [],
+  "recognized_sections": 4
+}
